@@ -2,8 +2,6 @@
 
 <img src="./assets/mario-hero.png" width="100%" alt="Abdul Wahid — AI / ML Developer | BS Artificial Intelligence"/>
 
-### Abdul Wahid — AI / ML Developer · BS Artificial Intelligence @ COMSATS University Islamabad (Attock Campus)
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=E7402E&center=true&vCenter=true&width=700&lines=%3E+AI+%2F+ML+Developer;%3E+Python+%26+Java+Engineer;%3E+Machine+Learning+Enthusiast;%3E+BS+Artificial+Intelligence+%40+COMSATS;%3E+Open+to+Opportunities" alt="Typing SVG" />
 
 <br/>
