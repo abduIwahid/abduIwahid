@@ -37,7 +37,7 @@ def api(url):
 def badge(text):
     safe = text.replace("-", "--").replace("_", "__").replace(" ", "_")
     return (
-        f'<img src="https://img.shields.io/badge/{safe}-006D32?style=flat-square" '
+        f'<img src="https://img.shields.io/badge/{safe}-C84C0C?style=flat-square" '
         f'alt="{html.escape(text)}"/>'
     )
 
@@ -45,7 +45,7 @@ def badge(text):
 def name_badge(text):
     safe = text.replace("-", "--").replace("_", "__").replace(" ", "_")
     return (
-        f'<img src="https://img.shields.io/badge/{safe}-006D32?style=flat" '
+        f'<img src="https://img.shields.io/badge/{safe}-E7402E?style=flat" '
         f'alt="{html.escape(text)}"/>'
     )
 
@@ -53,7 +53,7 @@ def name_badge(text):
 def link_badge(text):
     safe = text.replace("-", "--").replace("_", "__").replace(" ", "_")
     return (
-        f'<img src="https://img.shields.io/badge/{safe}-006D32?style=flat-square" '
+        f'<img src="https://img.shields.io/badge/{safe}-0058F8?style=flat-square" '
         f'alt="{html.escape(text)}"/>'
     )
 
