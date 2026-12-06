@@ -35,9 +35,7 @@
 
 <div align="center">
 
-<a href="https://www.abdulwahid.me"><img src="./assets/mario-pipe-portfolio.png" width="270" alt="Portfolio — abdulwahid.me"/></a>
-<a href="https://github.com/abduIwahid"><img src="./assets/mario-pipe-github.png" width="270" alt="GitHub — @abduIwahid"/></a>
-<a href="https://linkedin.com/in/abdu1wahid"><img src="./assets/mario-pipe-linkedin.png" width="270" alt="LinkedIn — Abdul Wahid"/></a>
+<a href="https://www.abdulwahid.me"><img src="./assets/mario-pipe-portfolio.png" width="33.33%" alt="Portfolio — abdulwahid.me"/></a><a href="https://github.com/abduIwahid"><img src="./assets/mario-pipe-github.png" width="33.33%" alt="GitHub — @abduIwahid"/></a><a href="https://linkedin.com/in/abdu1wahid"><img src="./assets/mario-pipe-linkedin.png" width="33.33%" alt="LinkedIn — Abdul Wahid"/></a>
 
 <br/>
 
@@ -100,20 +98,16 @@
 
 </div>
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/abduIwahid/WhyRisk"><img src="./assets/mario-level-whyrisk.png" width="100%" alt="WhyRisk — healthcare risk prediction with explainable AI (XGBoost, SHAP, FastAPI). Clear bonus: AUC 0.83"/></a></td>
-    <td width="50%"><a href="https://github.com/abduIwahid/apna-kiryana"><img src="./assets/mario-level-kiryana.png" width="100%" alt="Apna Kiryana — WhatsApp ordering system for kiryana stores (Next.js, WhatsApp, Groq). Placed 10th in COMBITS HackSphere '26 Round 2"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://evently-abdu1wahid.vercel.app"><img src="./assets/mario-level-evently.png" width="100%" alt="Evently — scan a QR, take a selfie, and face recognition finds your photos from the whole event gallery. Now live"/></a></td>
-    <td width="50%"><a href="https://github.com/abduIwahid/handwritten-digit-recognition"><img src="./assets/mario-level-digitnet.png" width="100%" alt="DigitNet — handwritten digit recognition, a neural network built from scratch in pure NumPy. 98.51% accuracy"/></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/abduIwahid/fa24-bai"><img src="./assets/mario-level-studyhub.png" width="100%" alt="Study Hub — course resources for the FA24-BAI cohort: notes, labs and past papers in one place"/></a></td>
-    <td width="50%"><a href="https://github.com/abduIwahid/Churnex"><img src="./assets/mario-level-churn.png" width="100%" alt="Customer Churn — churn prediction model flagging at-risk customers before they leave. 84% accuracy"/></a></td>
-  </tr>
-</table>
+<div align="center">
+
+<a href="https://github.com/abduIwahid/WhyRisk"><img src="./assets/mario-level-whyrisk.png" width="100%" alt="WhyRisk — healthcare risk prediction with explainable AI (XGBoost, SHAP, FastAPI). Clear bonus: AUC 0.83"/></a>
+<a href="https://github.com/abduIwahid/apna-kiryana"><img src="./assets/mario-level-kiryana.png" width="100%" alt="Apna Kiryana — WhatsApp ordering system for kiryana stores (Next.js, WhatsApp, Groq). Placed 10th in COMBITS HackSphere '26 Round 2"/></a>
+<a href="https://evently-abdu1wahid.vercel.app"><img src="./assets/mario-level-evently.png" width="100%" alt="Evently — scan a QR, take a selfie, and face recognition finds your photos from the whole event gallery. Now live"/></a>
+<a href="https://github.com/abduIwahid/handwritten-digit-recognition"><img src="./assets/mario-level-digitnet.png" width="100%" alt="DigitNet — handwritten digit recognition, a neural network built from scratch in pure NumPy. 98.51% accuracy"/></a>
+<a href="https://github.com/abduIwahid/fa24-bai"><img src="./assets/mario-level-studyhub.png" width="100%" alt="Study Hub — course resources for the FA24-BAI cohort: notes, labs and past papers in one place"/></a>
+<a href="https://github.com/abduIwahid/Churnex"><img src="./assets/mario-level-churn.png" width="100%" alt="Customer Churn — churn prediction model flagging at-risk customers before they leave. 84% accuracy"/></a>
+
+</div>
 
 ---
 
@@ -127,7 +121,6 @@
 
 <img src="https://streak-stats.demolab.com?user=abduIwahid&hide_border=true&background=1B1B3A&ring=E7402E&fire=F8B800&currStreakNum=E7402E&sideNums=6FA8FF&currStreakLabel=F8B800&sideLabels=F5EFE0&dates=CFC4A6&border_radius=10" alt="GitHub Streak" width="500"/>
 
-<br/>
 <br/>
 
 <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%"/>
@@ -291,10 +284,6 @@
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/abduIwahid/abduIwahid/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B1B3A,55:F8B800,100:E7402E&height=100&section=footer" width="100%" alt=""/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=2000&color=E88A4C&center=true&vCenter=true&width=900&lines=The+goal+of+AI+is+not+to+replace+human+intelligence%2C+but+to+augment+it." alt="Quote" />
 
 ⭐ **If you find my projects useful, consider giving them a star!** ⭐
 
