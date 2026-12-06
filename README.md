@@ -125,12 +125,12 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=abduIwahid&hide_border=true&background=FFFFFF&ring=E7402E&fire=F8B800&currStreakNum=E7402E&sideNums=0058F8&currStreakLabel=C84C0C&sideLabels=C84C0C&dates=7C2800&border_radius=10" alt="GitHub Streak" width="500"/>
+<img src="https://streak-stats.demolab.com?user=abduIwahid&hide_border=true&background=1B1B3A&ring=E7402E&fire=F8B800&currStreakNum=E7402E&sideNums=6FA8FF&currStreakLabel=F8B800&sideLabels=F5EFE0&dates=CFC4A6&border_radius=10" alt="GitHub Streak" width="500"/>
 
 <br/>
 <br/>
 
-<img src="./profile-3d-contrib/profile-green.svg" alt="3D Contribution Graph" width="100%"/>
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%"/>
 
 </div>
 
@@ -290,11 +290,11 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abduIwahid/abduIwahid/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%"/>
+<img src="https://raw.githubusercontent.com/abduIwahid/abduIwahid/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5C94FC,55:F8B800,100:E7402E&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1B1B3A,55:F8B800,100:E7402E&height=100&section=footer" width="100%" alt=""/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=2000&color=C84C0C&center=true&vCenter=true&width=900&lines=The+goal+of+AI+is+not+to+replace+human+intelligence%2C+but+to+augment+it." alt="Quote" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=2000&color=E88A4C&center=true&vCenter=true&width=900&lines=The+goal+of+AI+is+not+to+replace+human+intelligence%2C+but+to+augment+it." alt="Quote" />
 
 ⭐ **If you find my projects useful, consider giving them a star!** ⭐
 
