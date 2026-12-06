@@ -1,71 +1,129 @@
 <div align="center">
 
-<img src="./header.svg" width="100%" alt="Abdul Wahid — AI / ML Developer | BS Artificial Intelligence"/>
+<img src="./assets/mario-hero.png" width="100%" alt="Abdul Wahid — AI / ML Developer | BS Artificial Intelligence"/>
+
+### Abdul Wahid — AI / ML Developer · BS Artificial Intelligence @ COMSATS University Islamabad (Attock Campus)
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=%3E+AI+%2F+ML+Developer;%3E+Python+%26+Java+Engineer;%3E+Machine+Learning+Enthusiast;%3E+BS+Artificial+Intelligence+%40+COMSATS;%3E+Open+to+Opportunities" alt="Typing SVG" />
 
 <br/>
 <a href="https://abdul-wahid-portfolio.vercel.app/CV.pdf">
-  <img src="https://img.shields.io/badge/Download%20CV-006D32?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"/>
+  <img src="https://img.shields.io/badge/Download%20CV-E7402E?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV"/>
 </a>
 
 </div>
 
 ---
 
-## About Me
+<div align="center">
 
-<img src="./about-code.svg" width="100%" alt="About Abdul Wahid — a Python class: AI / ML Developer, BS Artificial Intelligence at COMSATS University Islamabad (Attock Campus), based in Pakistan, open to opportunities"/>
+<img src="./assets/mario-h-about.png" width="100%" alt="About Me"/>
 
----
-
-## Connect With Me
+</div>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/-0E4429?style=for-the-badge&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAADbklEQVR4nO3dSWwOYRzH8VFLbAdx4G6Jm1oOtsYWBxJpbT1y4OJGXIh9uSFOEluLiDiUoBJngpCII9JYDhUJTiSWkpKvPOkjepDq23nmff7zzO%2BTTNKkms5%2Fvkpn3uedyTIRERERERERERHJDRgFtAA7A23NwMjYc5USMB3oIrznwLTY85XxJ6OrgBj9o%2BgnZbCANRSvOUsJMB5Y4P%2BNbw28Xa5DkMsF7HeLPybj6hliNnAD6KnDQSsrd2yuA41FhhgGHAR%2BxZ62RNyx2ueOXRFBTsSersSOh46xPvZECVgTKsYI4GXsaRLwAhgeIsiy2JMkZHGIIIdjT5GQQyGCXIg9RULaQwTpiD1FQjoUxBYFMUZBjFEQYxTEmKSDfPH7thVY7Tf38VXgKzYlG%2BQUMGmAfZ4MnMWe5IL0Ahtr2PdNwE%2FsSC7ItiHs%2F3bsSCrIo6G%2B0AM8wIakgqzMMcMqbEgmyMc8y3b8sqJPsYdIKciDAHM8jD1ESkE6A8zRGXuIlILcCzDH%2FdhDpBTkPdCQY4YG4EPsIVIK4izIMcNCbEgqyM0cM9zChqSCDGltE7AOO5IL8hlYVMO%2BN%2FmvsSK5IM53d01roBNFfyK4A%2FiBLUkG%2BeOVXzO2BJjiN%2FfxEeA1NiUdpIwUxBgFMSbpIN3%2Bcsht4IrfbvvXPtznLEomSDdwCdgMzHXvbxzkeyDdn93iv%2FZN7CHKHuQpsMv99pR7iL%2BzTAV2A88izVS6IL3AeWBWkAL%2Ff%2FPqBf8966U0QdzKkIvub3CQo137HSMu1Wl1SimCuLd6zQ9ydHPwV4TdyWalg9wBJmRGABOBu1UN8riudzwYJP%2Fb2ZOqBXEXCGdkRtH3%2F0pPlYKcy4wD2qsUpLmidyTqsBpkTmYcfWf5lQmyNDMOWF6lIHsz44ADVQryFhiTGQWMLuiKsdkgzsnMKOB0QTObDuKcsXRySN9JYVuB85oP4rwDjgEbgBWRNve9j%2Fslq1Q9SJV0KIgtCmKMghijIMYoSIpB3KIDCaMtRBDdBDOcgyGCuBXlEkZTiCDD%2FcoQyacryI2UfZS1OXdGCPwqqb%2FWI0NzNGiMfo%2Br2K%2FHVdTEHas9hTyuol%2BYRv%2Bwkm%2B17VulfAOuATMLC%2FGPMOOAeQU98qi1pFuLPyZj6xZCREREREREREREREQkK5ffsLFpVV%2F956wAAAAASUVORK5CYII%3D)](https://www.abdulwahid.me)
-[![GitHub](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abduIwahid)
-[![LinkedIn](https://img.shields.io/badge/-26A641?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0ZGRiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+)](https://linkedin.com/in/abdu1wahid)
-[![Email](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulwahid.connects@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/-0E4429?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923078141252)
-[![ORCID](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=orcid&logoColor=ffffff)](https://orcid.org/0009-0003-8958-0485)
+<img src="./assets/mario-player.png" width="100%" alt="About Abdul Wahid — AI / ML Developer, BS Artificial Intelligence at COMSATS University Islamabad (Attock Campus), CGPA 3.46/4.00, based in Pakistan, open to opportunities. Quest cleared: ML Intern at Ezitech Institute (Eziline Software House), Jul–Sep 2026"/>
+
 </div>
 
 ---
 
-## Tech Stack & Skills
+<div align="center">
+
+<img src="./assets/mario-h-connect.png" width="100%" alt="Connect With Me"/>
+
+</div>
+
+<div align="center">
+
+<a href="https://www.abdulwahid.me"><img src="./assets/mario-pipe-portfolio.png" width="270" alt="Portfolio — abdulwahid.me"/></a>
+<a href="https://github.com/abduIwahid"><img src="./assets/mario-pipe-github.png" width="270" alt="GitHub — @abduIwahid"/></a>
+<a href="https://linkedin.com/in/abdu1wahid"><img src="./assets/mario-pipe-linkedin.png" width="270" alt="LinkedIn — Abdul Wahid"/></a>
+
+<br/>
+
+[![Email](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdulwahid.connects@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/923078141252)
+[![ORCID](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=orcid&logoColor=ffffff)](https://orcid.org/0009-0003-8958-0485)
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="./assets/mario-h-skills.png" width="100%" alt="Tech Stack & Skills"/>
+
+</div>
 
 <div align="center">
 
 **Languages**<br/>
-![Python](https://img.shields.io/badge/-26A641?style=for-the-badge&logo=python&logoColor=ffffff)
-![Java](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=openjdk&logoColor=ffffff)
+![Python](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=python&logoColor=ffffff)
+![Java](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=openjdk&logoColor=ffffff)
+![C++](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=cplusplus&logoColor=ffffff)
+![JavaScript](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=javascript&logoColor=ffffff)
 <br/><br/>
 
 **AI / Machine Learning**<br/>
-![scikit-learn](https://img.shields.io/badge/-0E4429?style=for-the-badge&logo=scikit-learn&logoColor=ffffff)
-![NumPy](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=numpy&logoColor=ffffff)
-![Pandas](https://img.shields.io/badge/-26A641?style=for-the-badge&logo=pandas&logoColor=ffffff)
+![scikit-learn](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=scikit-learn&logoColor=ffffff)
+![NumPy](https://img.shields.io/badge/-00A800?style=for-the-badge&logo=numpy&logoColor=ffffff)
+![Pandas](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=pandas&logoColor=ffffff)
+![SHAP](https://img.shields.io/badge/SHAP-C84C0C?style=for-the-badge)
+![MLflow](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=mlflow&logoColor=ffffff)
+![Matplotlib](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=matplotlib&logoColor=ffffff)
 <br/><br/>
 
 **Web & Backend**<br/>
-![FastAPI](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=fastapi&logoColor=ffffff)
-![Next.js](https://img.shields.io/badge/-0E4429?style=for-the-badge&logo=next.js&logoColor=ffffff)
-![Supabase](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=supabase&logoColor=ffffff)
-![Node.js](https://img.shields.io/badge/-26A641?style=for-the-badge&logo=nodedotjs&logoColor=ffffff)
+![FastAPI](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=fastapi&logoColor=ffffff)
+![Next.js](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=next.js&logoColor=ffffff)
+![Supabase](https://img.shields.io/badge/-00A800?style=for-the-badge&logo=supabase&logoColor=ffffff)
+![Node.js](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=nodedotjs&logoColor=ffffff)
+![Flask](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=flask&logoColor=ffffff)
+![React](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=react&logoColor=ffffff)
 <br/><br/>
 
 **Tools & Platforms**<br/>
-![Git](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=git&logoColor=ffffff)
-![GitHub](https://img.shields.io/badge/-0E4429?style=for-the-badge&logo=github&logoColor=ffffff)
-![VS Code](https://img.shields.io/badge/-006D32?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0ZGRiIgZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg==)
-![Jupyter](https://img.shields.io/badge/-26A641?style=for-the-badge&logo=jupyter&logoColor=ffffff)
+![Git](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=git&logoColor=ffffff)
+![GitHub](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=github&logoColor=ffffff)
+![VS Code](https://img.shields.io/badge/-00A800?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0ZGRiIgZD0iTTIzLjE1IDIuNTg3TDE4LjIxLjIxYTEuNDk0IDEuNDk0IDAgMCAwLTEuNzA1LjI5bC05LjQ2IDguNjMtNC4xMi0zLjEyOGEuOTk5Ljk5OSAwIDAgMC0xLjI3Ni4wNTdMLjMyNyA3LjI2MUExIDEgMCAwIDAgLjMyNiA4Ljc0TDMuODk5IDEyIC4zMjYgMTUuMjZhMSAxIDAgMCAwIC4wMDEgMS40NzlMMS42NSAxNy45NGEuOTk5Ljk5OSAwIDAgMCAxLjI3Ni4wNTdsNC4xMi0zLjEyOCA5LjQ2IDguNjNhMS40OTIgMS40OTIgMCAwIDAgMS43MDQuMjlsNC45NDItMi4zNzdBMS41IDEuNSAwIDAgMCAyNCAyMC4wNlYzLjkzOWExLjUgMS41IDAgMCAwLS44NS0xLjM1MnptLTUuMTQ2IDE0Ljg2MUwxMC44MjYgMTJsNy4xNzgtNS40NDh2MTAuODk2eiIvPjwvc3ZnPg==)
+![Jupyter](https://img.shields.io/badge/-E7402E?style=for-the-badge&logo=jupyter&logoColor=ffffff)
+![Docker](https://img.shields.io/badge/-0058F8?style=for-the-badge&logo=docker&logoColor=ffffff)
+![Vercel](https://img.shields.io/badge/-C84C0C?style=for-the-badge&logo=vercel&logoColor=ffffff)
 
 </div>
 
 ---
 
-## GitHub Stats
+<div align="center">
+
+<img src="./assets/mario-h-levels.png" width="100%" alt="Featured Projects"/>
+
+</div>
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/abduIwahid/WhyRisk"><img src="./assets/mario-level-whyrisk.png" width="100%" alt="WhyRisk — healthcare risk prediction with explainable AI (XGBoost, SHAP, FastAPI). Clear bonus: AUC 0.83"/></a></td>
+    <td width="50%"><a href="https://github.com/abduIwahid/apna-kiryana"><img src="./assets/mario-level-kiryana.png" width="100%" alt="Apna Kiryana — WhatsApp ordering system for kiryana stores (Next.js, WhatsApp, Groq). Placed 10th in COMBITS HackSphere '26 Round 2"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://evently-abdu1wahid.vercel.app"><img src="./assets/mario-level-evently.png" width="100%" alt="Evently — scan a QR, take a selfie, and face recognition finds your photos from the whole event gallery. Now live"/></a></td>
+    <td width="50%"><a href="https://github.com/abduIwahid/handwritten-digit-recognition"><img src="./assets/mario-level-digitnet.png" width="100%" alt="DigitNet — handwritten digit recognition, a neural network built from scratch in pure NumPy. 98.51% accuracy"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/abduIwahid/fa24-bai"><img src="./assets/mario-level-studyhub.png" width="100%" alt="Study Hub — course resources for the FA24-BAI cohort: notes, labs and past papers in one place"/></a></td>
+    <td width="50%"><a href="https://github.com/abduIwahid/Churnex"><img src="./assets/mario-level-churn.png" width="100%" alt="Customer Churn — churn prediction model flagging at-risk customers before they leave. 84% accuracy"/></a></td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+<img src="./assets/mario-h-stats.png" width="100%" alt="GitHub Stats"/>
+
+</div>
 
 <div align="center">
 
@@ -80,38 +138,50 @@
 
 ---
 
-## Education
+<div align="center">
+
+<img src="./assets/mario-h-education.png" width="100%" alt="Education — Degree Progress"/>
+
+</div>
 
 <div align="center">
 
-| Degree | Institution | Semester | CGPA |
-|:------:|:-----------:|:------:|:------:|
-| BS Artificial Intelligence | COMSATS University Islamabad, ATTOCK Campus | 5th | 3.46 |
+<img src="./assets/mario-progress.png" width="100%" alt="Degree progress — 5 of 8 semesters clear, Class of 2028"/>
+
+**BS Artificial Intelligence** — COMSATS University Islamabad, Attock Campus · 5th Semester · CGPA 3.46/4.00
 
 </div>
 
 ---
 
-<h2 align="center">Certificates & Achievements</h2>
+<div align="center">
+
+<img src="./assets/mario-h-certs.png" width="100%" alt="Certificates & Achievements"/>
+
+</div>
 
 <div align="center">
 
-[![View Full Certificates Repository](https://img.shields.io/badge/View_Full_Certificates_Repository-006D32?style=for-the-badge)](https://github.com/abduIwahid/certificates)
+[![View Full Certificates Repository](https://img.shields.io/badge/View_Full_Certificates_Repository-E7402E?style=for-the-badge)](https://github.com/abduIwahid/certificates)
 
 | Credential | Issuer | Date | Skills | Proof |
 |:-----------|:-------|:-----|:-------|:------|
-| [![Google AI Essentials](https://img.shields.io/badge/Google_AI_Essentials-006D32?style=flat)](https://github.com/abduIwahid/certificates/tree/main/google-ai-essentials)<br/><sub>Specialization · 5 Courses</sub> | Google via Coursera | May 2026 | AI · Prompt Engineering · Productivity | [![Verify](https://img.shields.io/badge/Verify-006D32?style=flat-square)](https://coursera.org/verify/specialization/ET3L35MRSLBI) |
-| [![ML with NumPy, pandas](https://img.shields.io/badge/ML_with_NumPy%2C_pandas-006D32?style=flat)](https://github.com/abduIwahid/certificates/tree/main/machine-learning-numpy-pandas)<br/><sub>Completion · 15 Hours</sub> | Educative.io | May 2026 | NumPy · pandas · scikit-learn | [![Verify](https://img.shields.io/badge/Verify-006D32?style=flat-square)](https://drive.google.com/file/d/1iCF1dC5lXYNjqLK-9EoYhNlrG8B_9QV0/view) |
-| [![MTM AI Hackathon](https://img.shields.io/badge/MTM_AI_Hackathon-006D32?style=flat)](https://github.com/abduIwahid/certificates/tree/main/mtm-ai-hackathon-2026)<br/><sub>Participation</sub> | GDGoC, COMSATS Wah | May 12, 2026 | AI Hackathon · Problem Solving | [![Verify](https://img.shields.io/badge/Verify-006D32?style=flat-square)](https://drive.google.com/file/d/1UGs2P9JgDlXth--FgMtQXr_n10pAjnsu/view) |
+| [![Google AI Essentials](https://img.shields.io/badge/Google_AI_Essentials-E7402E?style=flat)](https://github.com/abduIwahid/certificates/tree/main/google-ai-essentials)<br/><sub>Specialization · 5 Courses</sub> | Google via Coursera | May 2026 | AI · Prompt Engineering · Productivity | [![Verify](https://img.shields.io/badge/Verify-E7402E?style=flat-square)](https://coursera.org/verify/specialization/ET3L35MRSLBI) |
+| [![ML with NumPy, pandas](https://img.shields.io/badge/ML_with_NumPy%2C_pandas-E7402E?style=flat)](https://github.com/abduIwahid/certificates/tree/main/machine-learning-numpy-pandas)<br/><sub>Completion · 15 Hours</sub> | Educative.io | May 2026 | NumPy · pandas · scikit-learn | [![Verify](https://img.shields.io/badge/Verify-E7402E?style=flat-square)](https://drive.google.com/file/d/1iCF1dC5lXYNjqLK-9EoYhNlrG8B_9QV0/view) |
+| [![MTM AI Hackathon](https://img.shields.io/badge/MTM_AI_Hackathon-E7402E?style=flat)](https://github.com/abduIwahid/certificates/tree/main/mtm-ai-hackathon-2026)<br/><sub>Participation</sub> | GDGoC, COMSATS Wah | May 12, 2026 | AI Hackathon · Problem Solving | [![Verify](https://img.shields.io/badge/Verify-E7402E?style=flat-square)](https://drive.google.com/file/d/1UGs2P9JgDlXth--FgMtQXr_n10pAjnsu/view) |
 
-<img src="https://img.shields.io/badge/Total%20Certificates-3-26A641?style=for-the-badge&labelColor=0D1117" alt="Total Certificates: 3"/>
-<img src="https://img.shields.io/badge/Status-Continuously%20Updated-006D32?style=for-the-badge&labelColor=0D1117" alt="Continuously Updated"/>
+<img src="https://img.shields.io/badge/Total%20Certificates-3-0058F8?style=for-the-badge&labelColor=7C2800" alt="Total Certificates: 3"/>
+<img src="https://img.shields.io/badge/Status-Continuously%20Updated-E7402E?style=for-the-badge&labelColor=7C2800" alt="Continuously Updated"/>
 
 </div>
 
 ---
 
-<h2 align="center">Recent Projects & Contributions</h2>
+<div align="center">
+
+<img src="./assets/mario-h-projects.png" width="100%" alt="Recent Projects & Contributions"/>
+
+</div>
 
 <!-- PROJECTS:START -->
 <table>
@@ -156,24 +226,24 @@
 
 <table>
   <tr>
-    <td width="24%" valign="top"><a href="https://github.com/abduIwahid/Freelance-MarketPlace-Management-System"><img src="https://img.shields.io/badge/Freelance_Marketplace_Management_System-006D32?style=flat" alt="Freelance Marketplace Management System"/></a></td>
+    <td width="24%" valign="top"><a href="https://github.com/abduIwahid/Freelance-MarketPlace-Management-System"><img src="https://img.shields.io/badge/Freelance_Marketplace_Management_System-E7402E?style=flat" alt="Freelance Marketplace Management System"/></a></td>
     <td valign="top">
       SQL-based backend for managing freelancers, clients, projects, bids, and payments. Focuses on efficient data design, optimized queries, and secure transactions.<br/><br/>
-      <img src="https://img.shields.io/badge/SQL-0E4429?style=flat-square" alt="SQL"/>
+      <img src="https://img.shields.io/badge/SQL-C84C0C?style=flat-square" alt="SQL"/>
     </td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/abduIwahid/Inventory-Management-System"><img src="https://img.shields.io/badge/Inventory_Management_System-006D32?style=flat" alt="Inventory Management System"/></a></td>
+    <td valign="top"><a href="https://github.com/abduIwahid/Inventory-Management-System"><img src="https://img.shields.io/badge/Inventory_Management_System-E7402E?style=flat" alt="Inventory Management System"/></a></td>
     <td valign="top">
       OOP-based Java project (built in NetBeans) for managing products, stock levels, sales, and suppliers, using classes, inheritance, and encapsulation.<br/><br/>
-      <img src="https://img.shields.io/badge/Java-006D32?style=flat-square" alt="Java"/>
+      <img src="https://img.shields.io/badge/Java-E7402E?style=flat-square" alt="Java"/>
     </td>
   </tr>
   <tr>
-    <td valign="top"><a href="https://github.com/abduIwahid/Pac-Man"><img src="https://img.shields.io/badge/Pac--Man-006D32?style=flat" alt="Pac-Man"/></a></td>
+    <td valign="top"><a href="https://github.com/abduIwahid/Pac-Man"><img src="https://img.shields.io/badge/Pac--Man-E7402E?style=flat" alt="Pac-Man"/></a></td>
     <td valign="top">
       A maze game: eat every pellet while 3-4 ghosts chase you, and grab a Power Pellet to turn the tables.<br/><br/>
-      <img src="https://img.shields.io/badge/Jupyter%20Notebook-26A641?style=flat-square" alt="Jupyter Notebook"/>
+      <img src="https://img.shields.io/badge/Jupyter%20Notebook-0058F8?style=flat-square" alt="Jupyter Notebook"/>
     </td>
   </tr>
 </table>
@@ -182,7 +252,15 @@
 
 ---
 
-<h2 align="center">What I'm Working On</h2>
+<div align="center">
+
+<img src="./assets/mario-h-working.png" width="100%" alt="What I'm Working On"/>
+
+</div>
+
+<div align="center">
+
+What I'm Working On</h2>
 
 <div align="center">
 
@@ -191,14 +269,18 @@
   <tr><td>Exploring data science and predictive modeling</td></tr>
   <tr><td>Deepening expertise in deep learning and neural networks</td></tr>
   <tr><td>Developing my portfolio at <a href="https://www.abdulwahid.me">abdulwahid.me</a></td></tr>
-  <tr><td>Growing <a href="https://github.com/abduIwahid/fa24-bai">Study Hubb</a> and shipping EPMS</td></tr>
+  <tr><td>Growing <a href="https://github.com/abduIwahid/fa24-bai">Study Hub</a> and shipping EPMS</td></tr>
 </table>
 
 </div>
 
 ---
 
-<h2 align="center">Fun Facts</h2>
+<div align="center">
+
+<img src="./assets/mario-h-fun.png" width="100%" alt="Fun Facts"/>
+
+</div>
 
 <div align="center">
 
@@ -216,10 +298,16 @@
 
 <img src="https://raw.githubusercontent.com/abduIwahid/abduIwahid/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E4429,55:006D32,100:26A641&height=100&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:5C94FC,55:F8B800,100:E7402E&height=100&section=footer" width="100%" alt=""/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=2000&color=26A641&center=true&vCenter=true&width=900&lines=The+goal+of+AI+is+not+to+replace+human+intelligence%2C+but+to+augment+it." alt="Quote" />
 
 ⭐ **If you find my projects useful, consider giving them a star!** ⭐
+
+</div>
+
+<div align="center">
+
+<img src="./assets/mario-footer.png" width="100%" alt="Thank you for playing — press start to collaborate"/>
 
 </div>
