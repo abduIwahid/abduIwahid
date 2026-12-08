@@ -178,7 +178,7 @@
 <table>
   <tr>
     <td width="24%" valign="top"><a href="https://github.com/abduIwahid/Sem-5"><img src="https://img.shields.io/badge/Sem_5-E7402E?style=flat" alt="Sem 5"/></a><br/><sub>Jupyter Notebook</sub></td>
-    <td valign="top">5th Semester (BS AI, COMSATS Attock) — class labs, coding assignments and daily tasks: PAI, OS, Web Technologies.<br/><br/><a href="https://github.com/abduIwahid/Sem-5"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a></td>
+    <td valign="top">5th Semester (BS AI, COMSATS Attock) — class labs, coding assignments and daily tasks: PAI, OS, Web Technologies.<br/><br/><img src="https://img.shields.io/badge/bs--ai-C84C0C?style=flat-square" alt="bs-ai"/> <img src="https://img.shields.io/badge/comsats-C84C0C?style=flat-square" alt="comsats"/> <img src="https://img.shields.io/badge/java-C84C0C?style=flat-square" alt="java"/> <img src="https://img.shields.io/badge/jupyter--notebook-C84C0C?style=flat-square" alt="jupyter-notebook"/> <img src="https://img.shields.io/badge/operating--systems-C84C0C?style=flat-square" alt="operating-systems"/> <img src="https://img.shields.io/badge/python-C84C0C?style=flat-square" alt="python"/> <img src="https://img.shields.io/badge/web--technologies-C84C0C?style=flat-square" alt="web-technologies"/><br/><br/><a href="https://github.com/abduIwahid/Sem-5"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><a href="https://github.com/abduIwahid/Portfolio"><img src="https://img.shields.io/badge/Portfolio-E7402E?style=flat" alt="Portfolio"/></a><br/><sub>TypeScript</sub></td>
