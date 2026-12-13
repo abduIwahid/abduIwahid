@@ -177,6 +177,10 @@
 <!-- PROJECTS:START -->
 <table>
   <tr>
+    <td width="24%" valign="top"><a href="https://github.com/abduIwahid/amongus-portfolio"><img src="https://img.shields.io/badge/amongus_portfolio-E7402E?style=flat" alt="amongus portfolio"/></a><br/><sub>TypeScript</sub></td>
+    <td valign="top">A creative, Among Us–themed developer portfolio built with Next.js 15, Tailwind CSS, and Framer Motion. Designed to stand out — featuring animated impostor intro sequences, interactive mini-games, floating space characters, and a fully responsive design.<br/><br/><img src="https://img.shields.io/badge/abdulwahid-C84C0C?style=flat-square" alt="abdulwahid"/> <img src="https://img.shields.io/badge/ai-C84C0C?style=flat-square" alt="ai"/> <img src="https://img.shields.io/badge/amongus-C84C0C?style=flat-square" alt="amongus"/> <img src="https://img.shields.io/badge/portfolio-C84C0C?style=flat-square" alt="portfolio"/><br/><br/><a href="https://github.com/abduIwahid/amongus-portfolio"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a> · <a href="https://amongus-portfolio.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-0058F8?style=flat-square" alt="Live Demo"/></a></td>
+  </tr>
+  <tr>
     <td width="24%" valign="top"><a href="https://github.com/abduIwahid/ai-deep-research-agent"><img src="https://img.shields.io/badge/ai_deep_research_agent-E7402E?style=flat" alt="ai deep research agent"/></a><br/><sub>Python</sub></td>
     <td valign="top">AI deep research agent — plans, searches the web and compiles detailed, cited research reports on any topic.<br/><br/><img src="https://img.shields.io/badge/ai--agent-C84C0C?style=flat-square" alt="ai-agent"/> <img src="https://img.shields.io/badge/deep--research-C84C0C?style=flat-square" alt="deep-research"/> <img src="https://img.shields.io/badge/llm-C84C0C?style=flat-square" alt="llm"/> <img src="https://img.shields.io/badge/llm--agents-C84C0C?style=flat-square" alt="llm-agents"/><br/><br/><a href="https://github.com/abduIwahid/ai-deep-research-agent"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a></td>
   </tr>
@@ -203,10 +207,6 @@
   <tr>
     <td width="24%" valign="top"><a href="https://github.com/abduIwahid/github-mcp-agent"><img src="https://img.shields.io/badge/github_mcp_agent-E7402E?style=flat" alt="github mcp agent"/></a><br/><sub>Python</sub></td>
     <td valign="top">AI agent that explores and answers questions about GitHub repositories using the Model Context Protocol (MCP).<br/><br/><img src="https://img.shields.io/badge/ai--agent-C84C0C?style=flat-square" alt="ai-agent"/> <img src="https://img.shields.io/badge/github-C84C0C?style=flat-square" alt="github"/> <img src="https://img.shields.io/badge/mcp-C84C0C?style=flat-square" alt="mcp"/> <img src="https://img.shields.io/badge/model--context--protocol-C84C0C?style=flat-square" alt="model-context-protocol"/><br/><br/><a href="https://github.com/abduIwahid/github-mcp-agent"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a></td>
-  </tr>
-  <tr>
-    <td width="24%" valign="top"><a href="https://github.com/abduIwahid/agentic-rag-agent"><img src="https://img.shields.io/badge/agentic_rag_agent-E7402E?style=flat" alt="agentic rag agent"/></a><br/><sub>Python</sub></td>
-    <td valign="top">Agentic RAG assistant — ask questions over your documents with retrieval, reasoning and source-backed answers.<br/><br/><img src="https://img.shields.io/badge/ai--agent-C84C0C?style=flat-square" alt="ai-agent"/> <img src="https://img.shields.io/badge/embeddings-C84C0C?style=flat-square" alt="embeddings"/> <img src="https://img.shields.io/badge/llm-C84C0C?style=flat-square" alt="llm"/> <img src="https://img.shields.io/badge/rag-C84C0C?style=flat-square" alt="rag"/> <img src="https://img.shields.io/badge/vector--database-C84C0C?style=flat-square" alt="vector-database"/><br/><br/><a href="https://github.com/abduIwahid/agentic-rag-agent"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a></td>
   </tr>
 </table>
 <!-- PROJECTS:END -->
