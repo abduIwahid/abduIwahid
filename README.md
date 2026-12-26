@@ -177,12 +177,12 @@
 <!-- PROJECTS:START -->
 <table>
   <tr>
-    <td width="24%" valign="top"><a href="https://github.com/abduIwahid/test-portfolio"><img src="https://img.shields.io/badge/test_portfolio-E7402E?style=flat" alt="test portfolio"/></a><br/><sub>HTML</sub></td>
-    <td valign="top">Test portfolio — combined GetLayers reference build, authentic content<br/><br/><a href="https://github.com/abduIwahid/test-portfolio"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a></td>
-  </tr>
-  <tr>
     <td width="24%" valign="top"><a href="https://github.com/abduIwahid/Portfolio"><img src="https://img.shields.io/badge/Portfolio-E7402E?style=flat" alt="Portfolio"/></a><br/><sub>TypeScript</sub></td>
     <td valign="top">Personal portfolio of Abdul Wahid — AI/ML Developer &amp; BS AI student at COMSATS Attock. Built with Next.js. Live at abdulwahid.me<br/><br/><img src="https://img.shields.io/badge/ai-C84C0C?style=flat-square" alt="ai"/> <img src="https://img.shields.io/badge/machine--learning-C84C0C?style=flat-square" alt="machine-learning"/> <img src="https://img.shields.io/badge/nextjs-C84C0C?style=flat-square" alt="nextjs"/> <img src="https://img.shields.io/badge/portfolio-C84C0C?style=flat-square" alt="portfolio"/> <img src="https://img.shields.io/badge/react-C84C0C?style=flat-square" alt="react"/> <img src="https://img.shields.io/badge/tailwindcss-C84C0C?style=flat-square" alt="tailwindcss"/> <img src="https://img.shields.io/badge/typescript-C84C0C?style=flat-square" alt="typescript"/><br/><br/><a href="https://github.com/abduIwahid/Portfolio"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a> · <a href="https://www.abdulwahid.me"><img src="https://img.shields.io/badge/Live_Demo-0058F8?style=flat-square" alt="Live Demo"/></a></td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><a href="https://github.com/abduIwahid/test-portfolio"><img src="https://img.shields.io/badge/test_portfolio-E7402E?style=flat" alt="test portfolio"/></a><br/><sub>HTML</sub></td>
+    <td valign="top">Test portfolio — combined GetLayers reference build, authentic content<br/><br/><img src="https://img.shields.io/badge/animejs-C84C0C?style=flat-square" alt="animejs"/> <img src="https://img.shields.io/badge/github--pages-C84C0C?style=flat-square" alt="github-pages"/> <img src="https://img.shields.io/badge/html-C84C0C?style=flat-square" alt="html"/> <img src="https://img.shields.io/badge/lenis-C84C0C?style=flat-square" alt="lenis"/> <img src="https://img.shields.io/badge/portfolio-C84C0C?style=flat-square" alt="portfolio"/> <img src="https://img.shields.io/badge/threejs-C84C0C?style=flat-square" alt="threejs"/><br/><br/><a href="https://github.com/abduIwahid/test-portfolio"><img src="https://img.shields.io/badge/Repository-0058F8?style=flat-square" alt="Repository"/></a> · <a href="https://abduiwahid.github.io/test-portfolio/"><img src="https://img.shields.io/badge/Live_Demo-0058F8?style=flat-square" alt="Live Demo"/></a></td>
   </tr>
   <tr>
     <td width="24%" valign="top"><a href="https://github.com/abduIwahid/cinelog-tmdb"><img src="https://img.shields.io/badge/cinelog_tmdb-E7402E?style=flat" alt="cinelog tmdb"/></a><br/><sub>JavaScript</sub></td>
