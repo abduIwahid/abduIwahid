@@ -12,7 +12,7 @@ PIN_TOPIC = "pin"               # optional: repos with this topic always show fi
 EXCLUDE = {
     USER, "certificates",
     # already shown in Featured Projects
-    "MediSight-Healthcare-Platform", "Customer-Churn-Prediction",
+    "WhyRisk", "Churnex",
     "fa24-bai", "NearSend", "Predictly",
 }  # repo names to never show (add more here)
 README = "README.md"
@@ -20,8 +20,7 @@ START, END = "<!-- PROJECTS:START -->", "<!-- PROJECTS:END -->"
 
 # Optional display-name overrides: repo name -> title shown on the profile
 NAMES = {
-    "Customer-Churn-Prediction": "Churnex",
-    "fa24-bai": "Study Hubb",
+    "fa24-bai": "Study Hub",
 }
 
 
